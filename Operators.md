@@ -1,4 +1,12 @@
-# Mapping Operator
+# Operators
+
+SAGE's Operators are used to manipulate the data contained in Solr fields during a Job to ensure the desired values are written to the target Solr Core.
+
+Operator management is handled on the "Operator Management" tab of the administration second of CAP's user interface.
+
+[[screenshots/operators/mapping-operator/operator-management.jpg|New Operator]]
+
+## Mapping Operator
 
 The Mapping Operator is useful for transforming a list of initial values in a field into a list of corresponding mapped values.
 
@@ -20,7 +28,6 @@ An example scenario would be if a field contained months of the year in a abbrev
 | Dec            | December     |
 
 
-## Creation
+### Creation
 To create a new Mapping Operator, open the "Create Operator Modal" by clicking the "New" button while on the Operators tab of the management view.
 
-[[screenshots/operators/mapping-operator/new-operator-button.jpg|New Operator]]
