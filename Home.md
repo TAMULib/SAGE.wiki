@@ -1,3 +1,3 @@
 Welcome to the SAGE wiki!
 
-* Operators
+* [Operators](https://github.com/TAMULib/SAGE/wiki/Operators)
