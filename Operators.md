@@ -4,7 +4,7 @@ SAGE's Operators are used to manipulate the data contained in Solr fields during
 
 Operator management is handled on the "Operator Management" tab of the administration second of CAP's user interface.
 
-[[screenshots/operators/mapping-operator/operator-management.jpg|New Operator]]
+[[screenshots/operators/mapping-operator/operator-management.jpg|Operator Management]]
 
 ## Mapping Operator
 
@@ -31,3 +31,4 @@ An example scenario would be if a field contained months of the year in a abbrev
 ### Creation
 To create a new Mapping Operator, open the "Create Operator Modal" by clicking the "New" button while on the Operators tab of the management view.
 
+[[screenshots/operators/mapping-operator/create-operator-modal.jpg|New Operator]]
