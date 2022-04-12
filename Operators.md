@@ -1,5 +1,4 @@
 
-<img width="1172" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163060298-7cc84496-aced-4ae9-9473-207c996aacf6.png">
 # Operators
 
 SAGE's Operators are used to manipulate the data contained in Solr fields during a Job to ensure the desired values are written to the target Solr Core.
@@ -34,3 +33,5 @@ An example scenario would be if a field contained months of the year in a abbrev
 To create a new Mapping Operator, open the "Create Operator Modal" by clicking the "New" button while on the Operators tab of the management view.
 
 [[screenshots/operators/mapping-operator/create-operator-modal.jpg|New Operator]]
+
+<img width="1172" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163060298-7cc84496-aced-4ae9-9473-207c996aacf6.png">
