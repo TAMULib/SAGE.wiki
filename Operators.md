@@ -34,4 +34,4 @@ To create a new Mapping Operator, open the "Create Operator Modal" by clicking t
 
 [[screenshots/operators/mapping-operator/create-operator-modal.jpg|New Operator]]
 ### Example: Translating ISO language code to plain English
-<img width="1172" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163060298-7cc84496-aced-4ae9-9473-207c996aacf6.png">
+<img width="1168" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163204893-72e03b9b-cbfe-4d12-9a6c-2fd424b4b4d1.png">
