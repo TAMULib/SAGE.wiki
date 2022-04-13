@@ -37,6 +37,7 @@ To create a new Mapping Operator, open the "Create Operator Modal" by clicking t
 Example: Translating ISO language code to plain English
 
 <img width="1168" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163204893-72e03b9b-cbfe-4d12-9a6c-2fd424b4b4d1.png">
+
 ### Updating an Existing Operator
 <img width="1167" alt="Update_opreator" src="https://user-images.githubusercontent.com/10436265/163206273-1d640429-b838-4af5-9131-eee6a77452a1.png">
 
