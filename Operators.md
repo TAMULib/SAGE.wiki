@@ -41,7 +41,7 @@ Example: Translating ISO language code to plain English in the following steps:
 * `Mapping`: Enter the 3 letter ISO code and the corresponding language in plain English text 
   > eng-> English and click on the `Add` button
   > The `Remove` button will remove an remove the mapping entry
-  > Once the desired mappings are entered, click on the `Create` button to create the Operator
+* Once the desired mappings are entered, click on the `Create` button to create the Operator
 
 <img width="1168" alt="SAGE_ISO_LANG_OP" src="https://user-images.githubusercontent.com/10436265/163204893-72e03b9b-cbfe-4d12-9a6c-2fd424b4b4d1.png">
 
