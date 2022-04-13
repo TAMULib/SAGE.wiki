@@ -19,7 +19,6 @@ An example scenario would be if a field contained the 3 digit ISO code of langua
 | fre            | French       |
 | ger            | German       |
 | spa            | Spanish      |
-|----------------|--------------|
 
 For detailed view of the list, please Click Here - [ ISO Codes List](http://www.loc.gov/standards/iso639-2/php/code_list.php) 
 
