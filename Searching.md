@@ -1,0 +1,1 @@
+SAGE's offers several ways to configure and use the search algorithms. Many of these are based on Solr Core.
