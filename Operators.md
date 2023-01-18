@@ -1,6 +1,4 @@
 
-# Operators
-
 SAGE's Operators are used to manipulate the data contained in Solr fields during a Job to ensure the desired values are written to the target Solr Core.
 
 Operator management is handled on the "Operator Management" tab of the administration second of CAP's user interface.
