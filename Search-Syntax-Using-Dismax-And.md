@@ -1,11 +1,12 @@
 This follows a simple phrase based search process.
 
 ## Search Features
-- Use "+" or "-" to denote mandatory or prohibited matches of a given phrase.
-- The very first word should have "+" or "-" next to it.
+- Use `+` or `-` to denote mandatory or prohibited matches of a given phrase.
+- The very first word should have `+` or `-` next to it.
 - The very first word must not be quoted.
 - Use quotes to group phrases.
 - Searches are case-insensitive such that upper and lower case letters are treated as indistinguishable.
+- To match only a quoted string, use this trick: `-word1 +"word1 word2"`.
 
 ## Examples
 
@@ -34,3 +35,7 @@ Using a search of `+my +red -apple` should produce the following results:
 
 Using a search of `+my -red -apple` should produce the following results:
 - "My Orange"
+
+Using a search of `-red +"red apple"` should produce the following results:
+- "My Red Apple"
+- "Red Apple"
