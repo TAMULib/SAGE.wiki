@@ -48,13 +48,3 @@ Using a search of `+my -red -apple` should produce the following results:
 Using a search of `-red +"red apple"` should produce the following results:
 - "My Red Apple"
 - "Red Apple"
-
-Using a search of `my OR apple` should produce the following results:
-- no results
-
-Using a search of `+my OR +apple` should produce the following results:
-- "My Apple"
-- "My Red Apple"
-- "Red Apple"
-- "Blue Apple"
-- "My red hat is covering up an apple."
