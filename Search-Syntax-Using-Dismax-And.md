@@ -23,6 +23,9 @@ Consider the following titles:
 Using a search of `my apple` should produce the following results:
 - no results
 
+Using a search of `"my apple"` should produce the following results:
+- no results
+
 Using a search of `+my apple` should produce the following results:
 - "My Apple"
 - "My Red Apple"
