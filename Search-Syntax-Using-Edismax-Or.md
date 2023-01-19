@@ -8,7 +8,7 @@ This follows a simple phrase based search process with wildcard support.
 - The `+` and `-` may be ignored if there is only a single word.
 - Use quotes to group phrases.
 - Searches are case-insensitive such that upper and lower case letters are treated as indistinguishable.
-- Each space separated word or phrase is combined using an `or` condition only when the following word or phrase does not have a leading `+` or `-`.
+- Each space separated word or phrase is combined using an `or` condition except when the following word or phrase does not have a leading `+` or `-`.
 - The `+` and `-` may be ignored if there is only a single word.
 - Explicitly add either the word `AND` or the word `OR` between each space separated word to override the default combining condition.
 
