@@ -1,7 +1,5 @@
 SAGE offers different ways to search using different search algorithms chosen by the manager of a Discovery View.
 
-<img width="866" alt="Screenshot of search input bar" src="https://user-images.githubusercontent.com/10436265/213296773-55686e54-662c-422b-ad34-efe7cd224576.png">
-
 ## Case Sensitivity
 When something is case-sensitive, then the upper case or lower case equivalent characters are treated as different.
 When something is case-insensitive, then the upper case and lower case equivalent characters are treated as the same.
@@ -12,6 +10,8 @@ That is to say the search words `APPLE`, `Apple`, `apple`, and `aPPLe` are all t
 ## The Query Parsers
 Query parsers provide more advanced control over how searching is performed when attempting to match the requested keywords.
 The particular query parser used is determined by the manager who created the Discovery View.
+
+![Screenshot of Query Parser Field](https://user-images.githubusercontent.com/35114839/213544763-909902bf-773a-40fe-a2ee-a7c8a7cb4156.png)
 
 There are three different parsers.
 1. Standard Query Parser (Lucene)
@@ -32,6 +32,8 @@ Some of the common syntax for the **Lucene** and **Edismax** parsers:
 
 ## The Default Operand
 The **operand** determines how to interpet spaces between words.
+
+![Screenshot of Operand Field](https://user-images.githubusercontent.com/35114839/213545380-acea5ea5-37cb-463b-b72e-291b5725d0a3.png)
 
 There are two **operands** available:
 1. `OR`
