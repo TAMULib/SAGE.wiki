@@ -1,7 +1,7 @@
 This follows a simple phrase based search process with wildcard support.
 
 ## Search Features
-- The wildcard character '*' is supported, such as `wor*`.
+- The wildcard character `*` is supported, such as `wor*`.
 - Every search should start with a single wildcard `*`.
 - This generally peforms exact matches unless wildcards are used.
 - After the first wildcard, then `+` or `-` may be used to denote mandatory or prohibited matches of a given phrase.
