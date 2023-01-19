@@ -20,6 +20,9 @@ Consider the following titles:
 - "Yellow Banana"
 - "My red hat is covering up an apple."
 
+Using a search of `my apple` should produce the following results:
+- no results
+
 Using a search of `+my apple` should produce the following results:
 - "My Apple"
 - "My Red Apple"
