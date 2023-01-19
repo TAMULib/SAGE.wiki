@@ -1,6 +1,6 @@
 SAGE offers different ways to search using different search algorithms chosen by the manager of a Discovery View.
 
-<img width="866" alt="Search_Icon" src="https://user-images.githubusercontent.com/10436265/213296773-55686e54-662c-422b-ad34-efe7cd224576.png">
+<img width="866" alt="Screenshot of search input bar" src="https://user-images.githubusercontent.com/10436265/213296773-55686e54-662c-422b-ad34-efe7cd224576.png">
 
 ## Case Sensitivity
 When something is case-sensitive, then the upper case or lower case equivalent characters are treated as different.
