@@ -7,6 +7,7 @@ This follows a simple phrase based search process.
 - Use quotes to group phrases.
 - Searches are case-insensitive such that upper and lower case letters are treated as indistinguishable.
 - To match only a quoted string, use this trick: `-word1 +"word1 word2"`.
+- Each space separated term is combined using an `and` condition.
 
 ## Examples
 
