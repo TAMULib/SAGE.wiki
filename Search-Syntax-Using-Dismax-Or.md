@@ -7,7 +7,7 @@ This follows a simple phrase based search process.
 - Use quotes to group phrases.
 - Searches are case-insensitive such that upper and lower case letters are treated as indistinguishable.
 - To match only a quoted string, use quotes: `"word1 word2"`.
-- Each space separated term is combined using an `or` condition.
+- Each space separated word or phrase is combined using an `or` condition except when the following word or phrase does not have a leading `+` or `-`.
 - Explicitly add either the word `AND` or the word `OR` between each space separated word to override the default combining condition.
 
 ## Examples
@@ -43,42 +43,17 @@ Using a search of `+my apple` should produce the following results:
 Using a search of `+my +apple` should produce the following results:
 - "My Apple"
 - "My Red Apple"
-- "Red Apple"
-- "Blue Apple"
-- "My Orange"
 - "My red hat is covering up an apple."
 
 Using a search of `+my -red +apple` should produce the following results:
 - "My Apple"
-- "My Red Apple"
-- "Red Apple"
-- "Blue Apple"
-- "My Orange"
-- "Yellow Banana"
-- "My red hat is covering up an apple."
 
 Using a search of `+my +red -apple` should produce the following results:
-- "My Apple"
-- "My Red Apple"
-- "Red Apple"
-- "Blue Apple"
-- "My Orange"
-- "Yellow Banana"
-- "My red hat is covering up an apple."
+- no results
 
 Using a search of `+my -red -apple` should produce the following results:
-- "My Apple"
-- "My Red Apple"
-- "Red Apple"
-- "Blue Apple"
 - "My Orange"
-- "Yellow Banana"
-- "My red hat is covering up an apple."
 
 Using a search of `-red +"red apple"` should produce the following results:
-- "My Apple"
 - "My Red Apple"
 - "Red Apple"
-- "Blue Apple"
-- "My Orange"
-- "Yellow Banana"
