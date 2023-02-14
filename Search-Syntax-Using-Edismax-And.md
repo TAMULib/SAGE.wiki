@@ -1,4 +1,4 @@
-This follows a simple phrase based search process with keyword `OR` and `AND` support.
+This follows a simple phrase based search process with full keyword `OR` and `AND` support.
 
 ## Search Features
 - Use `+` or `-` to denote mandatory or prohibited matches of a given phrase.
