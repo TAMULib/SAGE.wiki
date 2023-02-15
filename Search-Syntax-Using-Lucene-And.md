@@ -1,4 +1,4 @@
-This follows a simple phrase based search process with wild card support.
+This follows a boosted phrase based search process that supports wild cards.
 
 ## Search Features
 - The wild card character `*` is supported and repesents 0 or more sequential characters, such as `wor*`.
