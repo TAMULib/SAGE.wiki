@@ -1,4 +1,4 @@
-This follows a simple phrase based search process with full keyword `OR` and `AND` support.
+This follows a boosted phrase based search process that supports wild cards.
 
 ## Search Features
 - Use `+` or `-` to denote mandatory or prohibited matches of a given phrase.
@@ -8,6 +8,7 @@ This follows a simple phrase based search process with full keyword `OR` and `AN
 - Explicitly add either the word `AND` (all upper-case) or the word `OR` (all upper-case) between each space separated word to override the default combining condition.
 - Explicitly add `NOT` (all upper-case) to exclude a word or phrase just like the `-` character.
 - Trailing punctuation is generally ignored when matching and can be omitted (for example, `Center,` and `Center` should be treated as the same search).
+- Adding `^` followed by a decimal number (called a boost) to a word or phrase, such as `word1^0.4 word2^5.3` allows for specifying priorties on how matching where the higher the number then the higher the priority.
 
 ## Examples
 
@@ -21,6 +22,11 @@ Consider the following titles:
 - My red hat is covering up an apple.
 
 Using a search of `my apple` should produce the following results:
+- My Apple
+- My Red Apple
+- My red hat is covering up an apple.
+
+Using a search of `my^2.0 apple^1.0` should produce the following results:
 - My Apple
 - My Red Apple
 - My red hat is covering up an apple.
