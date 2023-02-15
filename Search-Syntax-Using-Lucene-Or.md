@@ -12,7 +12,7 @@ This follows a simple phrase based search process with wild card support.
 - Explicitly add `NOT` (all upper-case) to exclude a word or phrase just like the `-` character.
 - Trailing punctuation is generally ignored when matching and can be omitted (for example, `Center,` and `Center` should be treated as the same search).
 - Adding `^` followed by a decimal number (called a boost) to a word or phrase, such as `word1^0.4 word2^5.3` allows for specifying priorties on how matching where the higher the number then the higher the priority.
-- The following characters may have special meaning and may need to be escaped for literal matching using the escape character `\`: `+ - && || ! ( ) { } [ ] ^ " ~ * ? : /`.
+- The following characters may have special meaning and may need to be escaped for literal matching using the escape character `\`: `+ - && || ! ( ) { } [ ] ^ " ~ * ? : / \`.
 
 ## Examples
 
