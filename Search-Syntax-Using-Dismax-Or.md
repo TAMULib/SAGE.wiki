@@ -21,7 +21,7 @@ Consider the following titles:
 - Yellow Banana
 - My red hat is covering up an apple.
 
-Using a search of `my apple` should produce the following results:
+Using a search of `my apple` should produce:
 - My Apple
 - My Red Apple
 - Red Apple
@@ -29,10 +29,10 @@ Using a search of `my apple` should produce the following results:
 - My Orange
 - My red hat is covering up an apple.
 
-Using a search of `my^2.0 apple^1.0` should produce the following results:
+Using a search of `my^2.0 apple^1.0` should produce:
 - no results
 
-Using a search of `"my apple"` should produce the following results:
+Using a search of `"my apple"` should produce:
 - My Apple
 - My Red Apple
 - Red Apple
@@ -40,7 +40,7 @@ Using a search of `"my apple"` should produce the following results:
 - My Orange
 - My red hat is covering up an apple.
 
-Using a search of `+my apple` should produce the following results:
+Using a search of `+my apple` should produce:
 - My Apple
 - My Red Apple
 - Red Apple
@@ -48,7 +48,7 @@ Using a search of `+my apple` should produce the following results:
 - My Orange
 - My red hat is covering up an apple.
 
-Using a search of `+my +apple` should produce the following results:
+Using a search of `+my +apple` should produce:
 - My Apple
 - My Red Apple
 - Red Apple
@@ -56,21 +56,21 @@ Using a search of `+my +apple` should produce the following results:
 - My Orange
 - My red hat is covering up an apple.
 
-Using a search of `+my -red +apple` should produce the following results:
+Using a search of `+my -red +apple` should produce:
 - My Apple
 - Blue Apple
 - My Orange
 
-Using a search of `+my +red -apple` should produce the following results:
+Using a search of `+my +red -apple` should produce:
 - no results
 
-Using a search of `+my -red -apple` should produce the following results:
+Using a search of `+my -red -apple` should produce:
 - My Orange
 
-Using a search of `-apple` should produce the following results:
+Using a search of `-apple` should produce:
 - My Orange
 - Yellow Banana
 
-Using a search of `"red apple"` should produce the following results:
+Using a search of `"red apple"` should produce:
 - My Red Apple
 - Red Apple
