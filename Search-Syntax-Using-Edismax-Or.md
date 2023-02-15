@@ -1,7 +1,7 @@
 This follows a boosted phrase based search process that supports wild cards.
 
 ## Search Features
-- The wildcard character `*` is supported, such as `wor*`.
+- The wild card character `*` is supported, such as `wor*`.
 - Use `+` or `-` to denote mandatory or prohibited matches of a given phrase.
 - Use quotes to group phrases for more precise matching, such as `"word1 word2"`.
 - Searches are case-insensitive such that upper and lower case letters are treated as indistinguishable, except for `AND`, `OR`, and `NOT` special use words.
