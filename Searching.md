@@ -18,11 +18,11 @@ There are three different parsers.
 2. DisMax Query Parser (Dismax)
 3. Extended DisMax Query Parser (Edismax)
 
-The **Standard Query Parser (Lucene)** is a robust and inuitive parser with a downside of being picky about syntax.
+The **Standard Query Parser (Lucene)** is a robust and intuitive parser with a downside of being picky about syntax.
 
-The **DisMax Query Parser (Dismax)** is a parser designed around searching and matching phrases without requiring complex syntax.
+The **DisMax Query Parser (Dismax)** is a parser designed around searching and matching phrases without requiring complex syntax and has no wild card support.
 
-The **Extended DisMax Query Parser (Edismax)** is a parser a variant of the **Dismax** parser that brings in the syntax of the **Lucene** parser.
+The **Extended DisMax Query Parser (Edismax)** is a parser a variant of the **Dismax** parser that brings in the syntax of the **Lucene** parser allowing for wild card support.
 
 Some of the common syntax for the **Lucene** and **Edismax** parsers:
 - Boolean operators such as `AND` (`+`, `&&`), `OR` (`||`), `NOT` (`-`) for combining words, such as `My OR apple` and `My AND apple`.
@@ -41,10 +41,10 @@ There are two **operands** available:
 
 The `OR` operand works by treated spaces as an **or** condition.
 For example, searching for "My Apple" could find particular titles such as:
-- "My red apple"
-- "My apple"
-- "Blue apple"
-- "My orange"
+- My red apple
+- My apple
+- Blue apple
+- My orange
 
 This works because the search is for the word `My` **or** the word `Apple`.
 
@@ -52,13 +52,13 @@ The most command behavior in search engines is to use the `OR` **operand**.
 
 The `AND` operand works by treated spaces as an **and** condition.
 For example, searching for "My Apple" could find particular titles such as:
-- "My apple"
+- My apple
 
 This works because the search is for the word `My` **and** the word `Apple`.
 
 ## Additional Resources
 
 The technical documentation for the Solr Core Parsers:
-- [Standard Query Parser (Lucene)](https://solr.apache.org/guide/7_7/the-standard-query-parser.html#the-standard-query-parser)
-- [DisMax Query Parser (Dismax)](https://solr.apache.org/guide/7_7/the-dismax-query-parser.html#the-dismax-query-parser)
-- [Extended DisMax Query Parser (Edismax)](https://solr.apache.org/guide/7_7/the-extended-dismax-query-parser.html#the-extended-dismax-query-parser)
+- [Standard Query Parser (Lucene)](https://solr.apache.org/guide/solr/latest/query-guide/standard-query-parser.html)
+- [DisMax Query Parser (Dismax)](https://solr.apache.org/guide/solr/latest/query-guide/dismax-query-parser.html)
+- [Extended DisMax Query Parser (Edismax)](https://solr.apache.org/guide/solr/latest/query-guide/edismax-query-parser.html)
