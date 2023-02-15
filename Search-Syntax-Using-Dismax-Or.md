@@ -1,4 +1,4 @@
-This follows a boosted phrase based search process that does not support wild cards.
+This follows a simple phrase based search process that does not support wild cards.
 
 ## Search Features
 - Use `+` or `-` to denote mandatory or prohibited matches of a given phrase.
