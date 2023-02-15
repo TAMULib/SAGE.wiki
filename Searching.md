@@ -27,7 +27,7 @@ The **Extended DisMax Query Parser (Edismax)** is a parser a variant of the **Di
 Some of the common syntax for the **Lucene** and **Edismax** parsers:
 - Boolean operators such as `AND` (`+`, `&&`), `OR` (`||`), `NOT` (`-`) for combining words, such as `My OR apple` and `My AND apple`.
 - Positive and negative queries, such as `+apple` or `-apple` where the `+` means with and `-` means without.
-- The following special characters must be esacped (using a backslash `\`) to match: `+` `-` `&&` `||` `!` `(` `)` `{` `}` `[` `]` `^` `"` `~` `*` `?` `:` `/` (Escaping the `!` would look like `\!`).
+- The following special characters must be escaped (using a backslash `\`) to match: `+` `-` `&&` `||` `!` `(` `)` `{` `}` `[` `]` `^` `"` `~` `*` `?` `:` `/` (Escaping the `!` would look like `\!`).
 - Terms can be grouped using the parenthesis, such as `Apple OR (my AND red)` to match either apple or both the words "my" and "red".
 
 ## The Default Operand
